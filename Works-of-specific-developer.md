@@ -1,6 +1,6 @@
 # Murugan Santhosh (Coordinator) ,
 ## Handle ; @terminaljoint
-## Refer ; 
+## Refer ; [Click here for transifex proof](https://app.transifex.com/python-doc/python-newest/translate/#ta/$/591974427?q=translator%3Aterminaljoint)
 ### since 26.03.2026
 ### translated ; # 33 strings
 ### reviewed ; # 27 strings
@@ -8,8 +8,8 @@
 ***
 
 # Hari (Coordinator) ,
-## Refer ; [Click here for transifex proof](https://app.transifex.com/python-doc/python-newest/translate/#ta/$/591974461?q=translator%3Anammahari)
 ## Handle ; @nammahari
+## Refer ; [Click here for transifex proof](https://app.transifex.com/python-doc/python-newest/translate/#ta/$/591974461?q=translator%3Anammahari)
 ### since 26.03.2026
 ### translated ; # 3 strings
 ### reviewed ; # 1 strings
