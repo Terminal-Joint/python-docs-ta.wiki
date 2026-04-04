@@ -14,9 +14,8 @@
 </ul>
  
 <hr>
-<h1>Our Contributions</h2>
 
-<hr>
+<h1>Our Contributions</h2>
 
 <h2 id="murugansanthosh">Murugan Santhosh</h2>
 
