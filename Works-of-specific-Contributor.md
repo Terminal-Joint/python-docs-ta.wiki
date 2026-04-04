@@ -45,7 +45,7 @@ and <a href="https://app.transifex.com/python-doc/python-docs-theme/translate/#t
 
 <b>Role:</b> Coordinator (Since 26.03.2026) <br>
 
-<b>Refer:</b> <a href="Click here for transifex proof](https://app.transifex.com/python-doc/python-newest/translate/#ta/$/591974461?q=translator%3Anammahari">Click here for transifex proof</a> 
+<b>Refer:</b> <a href="https://app.transifex.com/python-doc/python-newest/translate/#ta/$/591974461?q=translator%3Anammahari">Click here for transifex proof</a> <br> <br>
 
 
 <b>Translated:</b> #3 strings <br>
