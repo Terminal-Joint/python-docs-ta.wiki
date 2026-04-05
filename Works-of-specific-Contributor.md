@@ -15,6 +15,10 @@
 
 <h2>Reviewers</h2>
 
+<ul>
+<li><a href="#mohanraj">Mohan Raj</a></li>
+</ul>
+
 <h2>Translators</h2>
  
 <hr>
@@ -45,6 +49,19 @@ and <a href="https://app.transifex.com/python-doc/python-docs-theme/translate/#t
 <b>Refer:</b> <a href="https://app.transifex.com/python-doc/python-newest/translate/#ta/$/591974461?q=translator%3Anammahari">Click here for transifex proof</a> <br> <br>
 <b>Translated:</b> #3 strings <br>
 <b>Reviewed:</b> #1 strings <br>
+
+</p>
+
+<hr>
+
+<h2 id="mohanraj">Mohan Raj</h2>
+
+<p>
+<b>Handle:</b> @mohan213 <br>
+<b>Role:</b> Reviewer (Since 05.04.2026) <br>
+<b>Refer:</b> <a href="https://app.transifex.com/python-doc/python-newest/translate/#ta/$?q=translator%3Amohan213">Click here for transifex proof</a> <br> <br>
+<b>Translated:</b> #0 strings <br>
+<b>Reviewed:</b> #0 strings <br>
 
 </p>
 
